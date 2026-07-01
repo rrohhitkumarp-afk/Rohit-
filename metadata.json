@@ -1,0 +1,6 @@
+{
+  "name": "NextFrame",
+  "description": "Cinematic and futuristic portfolio for professional video editors, content creators, and agencies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
